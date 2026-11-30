@@ -1,20 +1,20 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "stars": 260,
  "repos": 119,
  "followers": 12,
- "contributions_total": 7096,
- "contributions_year": 1075,
+ "contributions_total": 7122,
+ "contributions_year": 1081,
  "since": 2021,
- "current": 2142,
+ "current": 2149,
  "current_since": "2021-01-12",
- "longest": 2142,
+ "longest": 2149,
  "longest_from": "2021-01-12",
- "longest_to": "2026-11-23",
+ "longest_to": "2026-11-30",
  "languages": [
   {
    "name": "JavaScript",
-   "pct": 60.6
+   "pct": 60.5
   },
   {
    "name": "HTML",
@@ -29,11 +29,11 @@
    "pct": 2.4
   },
   {
-   "name": "C++",
-   "pct": 1.6
+   "name": "Python",
+   "pct": 1.7
   },
   {
-   "name": "Python",
+   "name": "C++",
    "pct": 1.6
   },
   {
@@ -42,13 +42,6 @@
   }
  ],
  "calendar": [
-  2,
-  3,
-  4,
-  3,
-  2,
-  4,
-  7,
   4,
   2,
   2,
@@ -405,6 +398,13 @@
   3,
   7,
   3,
+  2,
+  6,
+  5,
+  4,
+  3,
+  4,
+  2,
   2
  ]
 }
